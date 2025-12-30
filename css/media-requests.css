@@ -1,0 +1,374 @@
+@media (max-width: 1230px) {
+   .categories__items {
+      column-gap: 40px;
+   }
+
+   /* --------------------------------------------- */
+
+   .reviews__swiper.swiper {
+      margin-left: -15px;
+   }
+}
+
+
+@media (max-width: 1092px) {
+   .header__container {
+      gap: 50px;
+      min-height: 100px;
+   }
+
+   .menu__list {
+      gap: 40px;
+   }
+
+   /* --------------------------------------------- */
+
+   .main__image img {
+      width: 100%;
+   }
+
+   .main__content {
+      flex: 0 1 60%;
+      padding-bottom: 0;
+   }
+
+   .main__decor {
+      flex: 0 1 40%;
+   }
+}
+
+
+@media (max-width: 991.98px) {
+   .main {
+      padding-bottom: 50px;
+   }
+
+   /* --------------------------------------------- */
+
+   .store {
+      padding-top: 50px;
+      padding-bottom: 50px;
+   }
+
+   .store__title {
+      margin-bottom: 50px;
+   }
+
+   .body-store__items {
+      grid-template-columns: repeat(2, 1fr);
+   }
+
+   /* --------------------------------------------- */
+
+   .page__categories {
+      padding-top: 50px;
+      padding-bottom: 50px;
+   }
+
+   .categories__title {
+      margin-bottom: 50px;
+   }
+
+   .categories__items {
+      column-gap: 30px;
+      grid-template-columns: repeat(2, 1fr);
+   }
+
+   /* --------------------------------------------- */
+
+   .page__brands {
+      padding-top: 50px;
+      padding-bottom: 50px;
+   }
+
+   .brands__items {
+      row-gap: 50px;
+      grid-template-columns: repeat(3, auto);
+   }
+
+   .brands__title {
+      margin-bottom: 40px;
+   }
+
+   /* --------------------------------------------- */
+
+   .why {
+      padding-top: 50px;
+      padding-bottom: 50px;
+   }
+
+   .why__items {
+      grid-template-columns: repeat(2, auto);
+   }
+
+   /* --------------------------------------------- */
+
+   .reviews {
+      padding-top: 80px;
+      padding-bottom: 80px;
+   }
+
+   .reviews__title {
+      margin-bottom: 50px;
+   }
+
+   .slide-swiper-reviews__body {
+      padding-left: 15px;
+   }
+
+   .slide-swiper-reviews {
+      flex-direction: column;
+   }
+
+   .slide-swiper-reviews__picture {
+      margin-bottom: 25px;
+   }
+
+   /* --------------------------------------------- */
+
+   .favorite {
+      padding-bottom: 50px;
+   }
+
+   .favorite__container {
+      flex-direction: column;
+   }
+
+   .favorite__title {
+      font-size: 38px;
+   }
+
+   .favorite__title:not(:last-child) {
+      margin-bottom: 25px;
+   }
+
+   /* --------------------------------------------- */
+
+   .footer {
+      padding-top: 30px;
+      padding-bottom: 30px;
+   }
+
+   .dody-footer {
+      flex-wrap: wrap;
+      justify-content: space-between;
+   }
+
+   .dody-footer__column_full {
+      flex: 0 1 50%;
+   }
+
+   .dody-footer__column:first-child {
+      flex: 1 1 100%;
+   }
+
+   .menu-footer {
+      justify-content: space-between;
+      gap: 50px;
+   }
+}
+
+
+@media (max-width: 767.98px) {
+   .title {
+      font-size: 38px;
+   }
+
+   /* --------------------------------------------- */
+
+   .header__container {
+      min-height: 65px;
+   }
+
+   /* --------------------------------------------- */
+
+   .main {
+      padding-bottom: 30px;
+   }
+
+   .main__content {
+      flex: 1 1 100%;
+      padding-right: 0;
+      padding-top: 80px;
+   }
+
+   .main__title {
+      font-size: 44px;
+   }
+
+   .main__decor {
+      display: none;
+   }
+
+   /* --------------------------------------------- */
+
+   .store {
+      padding-top: 30px;
+      padding-bottom: 30px;
+   }
+
+   .store__title {
+      margin-bottom: 20px;
+   }
+
+   .item__image:not(:last-child) {
+      margin-bottom: 20px;
+   }
+
+   /* --------------------------------------------- */
+
+   .page__categories {
+      padding-top: 30px;
+      padding-bottom: 30px;
+   }
+
+   .categories__title {
+      margin-bottom: 20px;
+   }
+
+   /* --------------------------------------------- */
+
+   .page__brands {
+      padding-top: 30px;
+      padding-bottom: 30px;
+   }
+
+   .brands__title {
+      margin-bottom: 25px;
+   }
+
+   /* --------------------------------------------- */
+
+   .why {
+      padding-top: 30px;
+      padding-bottom: 30px;
+   }
+
+   .why__items {
+      justify-content: stretch;
+      grid-template-columns: repeat(1, auto);
+   }
+
+   .item-why {
+      padding: 20px;
+   }
+
+   /* --------------------------------------------- */
+
+   .reviews {
+      padding-top: 30px;
+      padding-bottom: 30px;
+   }
+
+   .reviews__title {
+      margin-bottom: 30px;
+   }
+
+   /* --------------------------------------------- */
+
+   .favorite {
+      padding-bottom: 20px;
+   }
+
+   /* --------------------------------------------- */
+
+   .footer__copy {
+      padding-top: 50px;
+   }
+}
+
+
+@media (max-width: 600px) {
+   .brands__items {
+      row-gap: 20px;
+      justify-content: center;
+      grid-template-columns: repeat(2, auto);
+   }
+}
+
+
+@media (max-width: 560px) {
+   .body-store__items {
+      grid-template-columns: repeat(1, 1fr);
+   }
+}
+
+
+
+@media (max-width: 479.98px) {
+   .header__container {
+      gap: 15px;
+   }
+
+   .menu {
+      padding: 0;
+   }
+
+   .menu__list {
+      gap: 20px;
+   }
+
+   .header__logo {
+      width: 28px;
+      flex: 0 0 28px;
+      overflow: hidden;
+   }
+
+   /* --------------------------------------------- */
+
+   .actions-main {
+      flex-wrap: wrap;
+      justify-content: center;
+   }
+
+   .actions-main__button {
+      flex: 1 1 100%;
+   }
+
+   .actions-main__button:not(:last-child) {
+      margin-right: 0;
+      margin-bottom: 15px;
+   }
+
+   /* --------------------------------------------- */
+
+   .categories__items {
+      column-gap: 30px;
+      row-gap: 20px;
+      grid-template-columns: repeat(1, 1fr);
+   }
+
+   /* --------------------------------------------- */
+
+   .slide-swiper-reviews__image {
+      width: 270px;
+      height: 270px;
+   }
+
+   .slide-swiper-reviews__image:before {
+      content: '';
+      position: absolute;
+      top: 38px;
+      left: -80px;
+      border-radius: 30px 0 250px 250px;
+      width: 225px;
+      height: 187px;
+      background: #ff6428;
+      transform: rotate(-8deg);
+   }
+
+   .slide-swiper-reviews__text {
+      font-size: 18px;
+   }
+
+   .slide-swiper-reviews__text:not(:last-child) {
+      margin-bottom: 25px;
+   }
+
+   .swiper-reviews__pagination.swiper-pagination {
+      padding-top: 20px;
+      position: relative;
+      bottom: 0;
+      justify-content: center;
+   }
+}
